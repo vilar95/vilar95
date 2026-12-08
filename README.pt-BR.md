@@ -17,7 +17,7 @@
 Desenvolvedor **Full Cycle** com foco em **meios de pagamento**, atuando do mobile ao backend no time de **Smart Payments** da **Pinpag**.
 
 - **Mobile:** apps de pagamento em Flutter para terminais SmartPOS, com integração TEF (Auttar e SiTef) e camada nativa em Kotlin. Também desenvolvo apps whitelabel em Flutter para mobile e web.
-- **Backend:** serviços e APIs em Go e Python.
+- **Backend:** serviços e APIs em Go, Python e .NET.
 - **Cloud e DevOps:** uso serviços da AWS e trabalho com pipelines de CI/CD.
 - **Formação:** Análise e Desenvolvimento de Sistemas (USCS) e Técnico em Programação Back-End (SENAI).
 
@@ -26,14 +26,14 @@ Desenvolvedor **Full Cycle** com foco em **meios de pagamento**, atuando do mobi
 | Área | |
 |---|---|
 | **Mobile** | <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/> <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/> |
-| **Backend** | <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> |
-| **Cloud e DevOps** | <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> |
+| **Backend** | <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/> |
+| **Cloud e DevOps** | <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> |
 
 ## GitHub
 
 <p align="center">
-  <img height="220" src="./profile/stats.svg" alt="Estatísticas do GitHub"/>
-  <img height="220" src="./profile/top-langs.svg" alt="Linguagens mais usadas"/>
+  <img align="top" src="./profile/stats.svg" alt="Estatísticas do GitHub"/>
+  <img align="top" src="./profile/top-langs.svg" alt="Linguagens mais usadas"/>
 </p>
 
 <p align="center">
