@@ -32,6 +32,10 @@
 ## GitHub
 
 <p align="center">
-  <img height="170" src="./profile/stats.svg" alt="GitHub stats"/>
-  <img height="170" src="./profile/top-langs.svg" alt="Top languages"/>
+  <img height="220" src="./profile/stats.svg" alt="GitHub stats"/>
+  <img height="220" src="./profile/top-langs.svg" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="./profile/streak.svg" alt="GitHub streak"/>
 </p>

@@ -32,6 +32,10 @@ Desenvolvedor **Full Cycle** com foco em **meios de pagamento**, atuando do mobi
 ## GitHub
 
 <p align="center">
-  <img height="170" src="./profile/stats.svg" alt="Estatísticas do GitHub"/>
-  <img height="170" src="./profile/top-langs.svg" alt="Linguagens mais usadas"/>
+  <img height="220" src="./profile/stats.svg" alt="Estatísticas do GitHub"/>
+  <img height="220" src="./profile/top-langs.svg" alt="Linguagens mais usadas"/>
+</p>
+
+<p align="center">
+  <img src="./profile/streak.svg" alt="Sequência de contribuições"/>
 </p>
